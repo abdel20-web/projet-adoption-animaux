@@ -1,3 +1,7 @@
+/*  =========================
+    01. GLOBAL STYLES
+    ========================= */
+
 * {
     margin: 0;
     padding: 0;
@@ -10,7 +14,9 @@ body {
     flex-direction: column;
 }
 
-/* HEADER */
+/*  =========================
+    02. HEADER & NAVIGATION
+    ========================= */
 
 header {
     display: flex;
@@ -51,19 +57,25 @@ a {
     display: none;
 }
 
-/* MAIN */
+/*  =========================
+    03. MAIN
+    ========================= */
 
 main {
     margin-bottom: 30px;
     flex: 1;
 }
 
+/*  =========================
+    04. HERO
+    ========================= */
+
 #hero {
     background-image: linear-gradient(
             to right,
             rgba(0, 0, 0, 0.35),
             rgba(0, 0, 0, 0.1)
-        ), url('../img/Prairie verdoyante et bokeh ensoleillé.png');
+        ), url('../img/hero-prairie.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -84,11 +96,9 @@ main {
     gap: 20px;
 }
 
-@media (min-width: 1000px) {
-    #hero-container {
-        font-size: 1.8rem;
-    }
-}
+/*  =========================
+    05. VALUES
+    ========================= */
 
 #valeurs {
     display: grid;
@@ -115,6 +125,14 @@ main {
 .valeur.engagement {
     border: none;
 }
+
+.valeur h2 {
+    font-size: 1.17em;
+}
+
+/*  =========================
+    06. DOG CARDS
+    ========================= */
 
 #chiens {
     width: 90%;
@@ -180,13 +198,13 @@ main {
     color: #A84E32;
 }
 
-#caract {
+.caract {
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
-#description {
+.description {
     flex: 1;
 }
 
@@ -211,12 +229,9 @@ main {
     display: none;
 }
 
-.back-arrow {
-    text-align: center;
-    color: #A84E32;
-    cursor: pointer;
-    border: none;
-}
+/*  =========================
+    07. PROFILE OVERLAY
+    ========================= */
 
 .story-card {
     display: flex;
@@ -234,6 +249,13 @@ main {
     transition: all 0.7s ease;
 }
 
+.back-arrow {
+    text-align: center;
+    color: #A84E32;
+    cursor: pointer;
+    border: none;
+}
+
 .infos:has(.fiche-toggle:checked) ~ .story-card {
     visibility: visible;
     opacity: 1;
@@ -244,12 +266,16 @@ main {
     opacity: 0.6;
 }
 
+/*  =========================
+    08. SUCCESS STORIES
+    ========================= */
+
 #success-stories {
     background-image: linear-gradient(
             to right,
             rgba(0, 0, 0, 0.35),
             rgba(0, 0, 0, 0.1)
-        ), url('../img/Tendresse dorée avec un golden retriever.png');
+        ), url('../img/success-stories.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -295,6 +321,99 @@ main {
     padding: 2px;
 }
 
+#success-stories a:hover {
+    background-color: #A84E32;
+    color: white;
+}
+
+/*  =========================
+    09. PARTNERS & VOLUNTEERING
+    ========================= */
+
+#partenariats-volontariats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#partenaires {
+    align-content: center;
+    display: grid;
+    grid-template-rows: subgrid;
+    grid-row: span 4;
+    gap: 20px;
+    text-align: center;
+    padding: 20px;
+}
+
+#volontariats {
+    align-content: center;
+    display: grid;
+    grid-template-rows: subgrid;
+    grid-row: span 3;
+    gap: 20px;
+    text-align: center;
+    padding: 20px;
+}
+
+#partenaires {
+    border-right: 1px solid lightgray;
+}
+
+#logos-partenaires {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-partenaires {
+    width: 72px;
+    height: auto;
+    cursor: pointer;
+}
+
+#voir-sources {
+    color: #A84E32;
+    cursor: pointer;
+}
+
+.decouverte.volontariats {
+    background-color: #A84E32;
+    color: white;
+    border-radius: 15px;
+    padding: 5px;
+    width: fit-content;
+}
+
+.decouverte.volontariats:hover {
+    border: 2px solid #A84E32;
+    color: #A84E32;
+    background-color: transparent;
+}
+
+/*  =========================
+    10. FOOTER
+    ========================= */
+
+footer {
+    background-color: #12350F;
+    height: 80px;
+    align-content: center;
+}
+
+#footer-container {
+    width: 90%;
+    margin: 0 auto;
+    color: #FFFFFF;
+}
+
+/*  =========================
+    11. RESPONSIVE DESIGN
+    ========================= */
+
 @media (min-width: 1000px) {
     .story-card {
         justify-content: center;
@@ -305,13 +424,25 @@ main {
         margin: 0 auto;
         margin-bottom: 18px;
     }
+    #hero-container {
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 1000px) {
+    #cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .story-card {
+        justify-content: center;
+    }
 }
 
 @media (max-width: 850px) {
-    #caract {
+    .caract {
         display: block;
     }
-    #caract h3 {
+    .caract h3 {
         margin-bottom: 10px;
     }
 }
@@ -378,7 +509,7 @@ main {
         margin: 20px;
         font-size: 24px;
     }
-    header:has(#menu-toggle:checked) #logo,
+    header:has(#menu-toggle:checked) #dog-logo,
     header:has(#menu-toggle:checked) label.hamburger
     {
         position: relative;
@@ -421,71 +552,6 @@ main {
         width: 60%;
         margin: 0 auto;
     }
-}
-
-#partenariats-volontariats {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 15px;
-    width: 90%;
-    max-width: 1200px;
-    margin: 0 auto;
-}
-
-#partenaires {
-    align-content: center;
-    display: grid;
-    grid-template-rows: subgrid;
-    grid-row: span 4;
-    gap: 20px;
-    text-align: center;
-    padding: 20px;
-}
-
-#volontariats {
-    align-content: center;
-    display: grid;
-    grid-template-rows: subgrid;
-    grid-row: span 3;
-    gap: 20px;
-    text-align: center;
-    padding: 20px;
-}
-
-#partenaires {
-    border-right: 1px solid lightgray;
-}
-
-#logos-partenaires {
-    display: flex;
-}
-
-.logo-partenaires {
-    width: 72px;
-    height: auto;
-    cursor: pointer;
-}
-
-#voir-sources {
-    color: #A84E32;
-    cursor: pointer;
-}
-
-.decouverte.volontariats {
-    background-color: #A84E32;
-    color: white;
-    border-radius: 15px;
-    padding: 5px;
-    width: fit-content;
-}
-
-.decouverte.volontariats:hover {
-    border: 2px solid #A84E32;
-    color: #A84E32;
-    background-color: transparent;
-}
-
-@media (max-width: 700px) {
     #partenariats-volontariats {
         grid-template-columns: 1fr;
         gap: 10px;
@@ -510,21 +576,6 @@ main {
         display: flex;
         justify-content: flex-end;
     }
-}
-
-footer {
-    background-color: #12350F;
-    height: 80px;
-    align-content: center;
-}
-
-#footer-container {
-    width: 90%;
-    margin: 0 auto;
-    color: #FFFFFF;
-}
-
-@media (max-width: 700px) {
     #footer-container {
         text-align: center;
     }
