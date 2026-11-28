@@ -327,6 +327,11 @@ main {
     padding: 2px;
 }
 
+#success-stories a:hover {
+    background-color: #A84E32;
+    color: white;
+}
+
 /*  =========================
     09. PARTNERS & VOLUNTEERING
     ========================= */
