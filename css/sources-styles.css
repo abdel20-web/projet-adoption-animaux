@@ -1,3 +1,7 @@
+/*  =========================
+    01. GLOBAL STYLES
+    ========================= */
+
 * {
     margin: 0;
     padding: 0;
@@ -10,7 +14,9 @@ body {
     flex-direction: column;
 }
 
-/* HEADER */
+/*  =========================
+    02. HEADER & NAVIGATION
+    ========================= */
 
 header {
     display: flex;
@@ -39,7 +45,13 @@ header ul {
     border-bottom: 2px solid #A84E32;
 }
 
-
+#contact {
+    border: 2px solid black;
+    padding: 7px 10px 7px 10px;
+    border-radius: 20px;
+    background-color: #12350F;
+    color: #FFFFFF;
+}
 
 a {
     text-decoration: none;
@@ -51,12 +63,16 @@ a {
     display: none;
 }
 
+/*  =========================
+    03. HERO SECTION
+    ========================= */
+
 #hero {
     background-image: linear-gradient(
             to right,
             rgba(0, 0, 0, 0.35),
             rgba(0, 0, 0, 0.1)
-        ), url('../img/Parc verdoyant baigné de soleil.png');
+        ), url('../img/hero-pelouse.webp');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -77,23 +93,27 @@ a {
     gap: 20px;
 }
 
-@media (min-width: 1000px) {
-    #hero-container {
-        font-size: 1.8rem;
-    }
-}
-
-/* MAIN */
+/*  =========================
+    04. MAIN LAYOUT
+    ========================= */
 
 main {
     margin-bottom: 30px;
     flex: 1;
 }
 
+/*  =========================
+    05. PARTNER ORGANIZATIONS
+    ========================= */
+
 #partenariats {
     width: 90%;
     margin: 30px auto;
 }
+
+/*  =========================
+    06. PARTNER CARDS
+    ========================= */
 
 #cards {
     display: grid;
@@ -140,8 +160,41 @@ main {
     color: white;
 }
 
+/*  =========================
+    07. FOOTER
+    ========================= */
+
+footer {
+    background-color: #12350F;
+    height: 80px;
+    align-content: center;
+}
+
+#footer-container {
+    width: 90%;
+    margin: 0 auto;
+    color: #FFFFFF;
+}
+
+.project-disclaimer {
+    font-size: 0.75rem;
+    font-weight: normal;
+    opacity: 0.8;
+    margin-top: 5px;
+}
+
+/*  =========================
+    08. RESPONSIVE
+    ========================= */
+
+@media (min-width: 1000px) {
+    #hero-container {
+        font-size: 1.8rem;
+    }
+}
+
 @media (max-width: 700px) {
-        #nav-largeScreen,
+    #nav-largeScreen,
     #menu-toggle,
     .menu
     {
@@ -202,7 +255,7 @@ main {
         margin: 20px;
         font-size: 24px;
     }
-    header:has(#menu-toggle:checked) #logo,
+    header:has(#menu-toggle:checked) #dog-logo,
     header:has(#menu-toggle:checked) label.hamburger
     {
         position: relative;
@@ -211,23 +264,6 @@ main {
     #cards {
         grid-template-columns: repeat(1, 1fr);
     }
-}
-
-/* FOOTER */
-
-footer {
-    background-color: #12350F;
-    height: 80px;
-    align-content: center;
-}
-
-#footer-container {
-    width: 90%;
-    margin: 0 auto;
-    color: #FFFFFF;
-}
-
-@media (max-width: 700px) {
     #footer-container {
         text-align: center;
     }

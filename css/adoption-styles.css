@@ -1,7 +1,12 @@
-body {
+* {
     margin: 0;
     padding: 0;
+}
+
+body {
     background-color: #FAF7F2;
+    display: flex;
+    flex-direction: column;
 }
 
 /* HEADER */
@@ -52,7 +57,7 @@ a {
             to right,
             rgba(0, 0, 0, 0.35),
             rgba(0, 0, 0, 0.1)
-        ), url('../img/Parc verdoyant baigné de soleil.png');
+        ), url('../img/hero-prairie.webp');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -73,6 +78,14 @@ a {
     gap: 20px;
 }
 
+#contact {
+    border: 2px solid black;
+    padding: 7px 10px 7px 10px;
+    border-radius: 20px;
+    background-color: #12350F;
+    color: #FFFFFF;
+}
+
 @media (min-width: 1000px) {
     #hero-container {
         font-size: 1.8rem;
@@ -80,6 +93,10 @@ a {
 }
 
 /* MAIN */
+
+main {
+    flex: 1;
+}
 
 .dogs-grid {
     width: 90%;
@@ -109,6 +126,7 @@ a {
     padding: 15px;
     display: flex;
     flex-direction: column;
+    gap: 20px;
     flex: 1;
 }
 
@@ -179,6 +197,13 @@ a {
 .btn-filter:hover {
     background-color: #a04020;
     color: white;
+}
+
+.filter-bar:has(#filter-sexe option[value="male"]:checked)~.dogs-grid .dog-card:not(:has(.male)){
+            display: none;
+}
+.filter-bar:has(#filter-sexe option[value="femelle"]:checked)~.dogs-grid .dog-card:not(:has(.femelle)){
+            display: none;
 }
 
 /* Grille d'informations en cadre */
@@ -405,6 +430,13 @@ footer {
     width: 90%;
     margin: 0 auto;
     color: #FFFFFF;
+}
+
+.project-disclaimer {
+    font-size: 0.75rem;
+    font-weight: normal;
+    opacity: 0.8;
+    margin-top: 5px;
 }
 
 @media (max-width: 700px) {

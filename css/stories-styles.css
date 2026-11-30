@@ -1,3 +1,7 @@
+/*  =========================
+    01. GLOBAL STYLES
+    ========================= */
+
 * {
     margin: 0;
     padding: 0;
@@ -10,7 +14,9 @@ body {
     flex-direction: column;
 }
 
-/* HEADER */
+/*  =========================
+    02. HEADER & NAVIGATION
+    ========================= */
 
 header {
     display: flex;
@@ -39,7 +45,13 @@ header ul {
     border-bottom: 2px solid #A84E32;
 }
 
-
+#contact {
+    border: 2px solid black;
+    padding: 7px 10px 7px 10px;
+    border-radius: 20px;
+    background-color: #12350F;
+    color: #FFFFFF;
+}
 
 a {
     text-decoration: none;
@@ -51,12 +63,16 @@ a {
     display: none;
 }
 
+/*  =========================
+    03. HERO SECTION
+    ========================= */
+
 #hero {
     background-image: linear-gradient(
             to right,
             rgba(0, 0, 0, 0.35),
             rgba(0, 0, 0, 0.1)
-        ), url('../img/Parc verdoyant baigné de soleil.png');
+        ), url('../img/hero-pelouse.webp');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -83,12 +99,18 @@ a {
     }
 }
 
-/* MAIN */
+/*  =========================
+    04. MAIN LAYOUT
+    ========================= */
 
 main {
     margin-bottom: 30px;
     flex: 1;
 }
+
+/*  =========================
+    05. CAROUSEL LAYOUT
+    ========================= */
 
 #slider {
     width: 60%;
@@ -112,6 +134,10 @@ main {
     flex-shrink: 0;
     box-sizing: border-box;
 }
+
+/*  =========================
+    06. CAROUSEL NAVIGATION
+    ========================= */
 
 input {
     display: none;
@@ -153,6 +179,10 @@ label {
     display: none;
 }
 
+/*  =========================
+    07. CAROUSEL LOGIC
+    ========================= */
+
 #slide1:checked ~ .nav1,
 #slide2:checked ~ .nav2,
 #slide3:checked ~ .nav3,
@@ -175,6 +205,10 @@ label {
 #slide4:checked ~ .carousel .cards {
     transform: translateX(-300%);
 }
+
+/*  =========================
+    08. STORY OVERLAY
+    ========================= */
 
 .card label:not(.return-btn) {
     display: block;
@@ -230,6 +264,10 @@ label {
     visibility: hidden;
 }
 
+/*  =========================
+    09. CARD CONTENT
+    ========================= */
+
 .card {
     border: 1px solid lightgray;
     display: grid;
@@ -264,6 +302,33 @@ label {
 .return-btn {
     border: none;
 }
+
+/*  =========================
+    10. FOOTER
+    ========================= */
+
+footer {
+    background-color: #12350F;
+    height: 80px;
+    align-content: center;
+}
+
+#footer-container {
+    width: 90%;
+    margin: 0 auto;
+    color: #FFFFFF;
+}
+
+.project-disclaimer {
+    font-size: 0.75rem;
+    font-weight: normal;
+    opacity: 0.8;
+    margin-top: 5px;
+}
+
+/*  =========================
+    11. RESPONSIVE DESIGN
+    ========================= */
 
 @media (min-width: 1000px) {
     .card label:not(.return-btn, .prev, .next) {
@@ -351,7 +416,7 @@ label {
         margin: 20px;
         font-size: 24px;
     }
-    header:has(#menu-toggle:checked) #logo,
+    header:has(#menu-toggle:checked) #dog-logo,
     header:has(#menu-toggle:checked) label.hamburger
     {
         position: relative;
@@ -360,23 +425,6 @@ label {
     #stories-grid {
         grid-template-columns: repeat(1, 1fr);
     }
-}
-
-/* FOOTER */
-
-footer {
-    background-color: #12350F;
-    height: 80px;
-    align-content: center;
-}
-
-#footer-container {
-    width: 90%;
-    margin: 0 auto;
-    color: #FFFFFF;
-}
-
-@media (max-width: 700px) {
     #footer-container {
         text-align: center;
     }
