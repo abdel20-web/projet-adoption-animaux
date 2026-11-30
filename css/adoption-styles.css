@@ -117,7 +117,7 @@ main {
 
 .dog-img {
     width: 100%;
-    height: auto;
+    min-height: 190px;
     object-fit: cover;            
     object-position: center; 
 }
@@ -199,10 +199,31 @@ main {
     color: white;
 }
 
-.filter-bar:has(#filter-sexe option[value="male"]:checked)~.dogs-grid .dog-card:not(:has(.male)){
+.filter-bar:has(#filter-sexe option[value="male"]:checked)~.dogs-grid .dog-card:has(.femelle){
             display: none;
 }
-.filter-bar:has(#filter-sexe option[value="femelle"]:checked)~.dogs-grid .dog-card:not(:has(.femelle)){
+
+.filter-bar:has(#filter-sexe option[value="femelle"]:checked)~.dogs-grid .dog-card:has(.male){
+            display: none;
+}
+
+.filter-bar:has(#filter-animal option[value="chien"]:checked)~.dogs-grid .dog-card:has(.chat){
+            display: none;
+}
+
+.filter-bar:has(#filter-animal option[value="chat"]:checked)~.dogs-grid .dog-card:has(.chien){
+            display: none;
+}
+
+.filter-bar:has(#filter-age option[value="chiot-chaton"]:checked)~.dogs-grid .dog-card:has(.adulte, .senior){
+            display: none;
+}
+
+.filter-bar:has(#filter-age option[value="adulte"]:checked)~.dogs-grid .dog-card:has(.chiot-chaton, .senior){
+            display: none;
+}
+
+.filter-bar:has(#filter-age option[value="senior"]:checked)~.dogs-grid .dog-card:has(.chiot-chaton, .adulte){
             display: none;
 }
 
