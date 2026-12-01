@@ -211,6 +211,10 @@
     flex: 1;
 }
 
+#success-stories h2 {
+    color: white;
+}
+
 #decouverte {
     width: 80%;
     padding: 2px;
@@ -293,7 +297,7 @@
     background-color: #A84E32;
     color: white;
     border-radius: 15px;
-    padding: 5px;
+    padding: 7px;
     width: fit-content;
 }
 
@@ -302,8 +306,6 @@
     color: #A84E32;
     background-color: transparent;
 }
-
-
 
 /*  =========================
     07. RESPONSIVE DESIGN

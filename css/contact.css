@@ -39,7 +39,9 @@ a {
     cursor: pointer;
 }
 
-
+#nav-mobile {
+    display: none;
+}
 
 #hero {
     background-image: linear-gradient(
@@ -76,7 +78,11 @@ a {
 }
 
 #contact {
-    border-bottom:2px solid #A84E32 ;
+    border: 2px solid black;
+    padding: 7px 10px 7px 10px;
+    border-radius: 20px;
+    background-color: #12350F;
+    color: #FFFFFF;
 }
 
 #contenair{
@@ -97,18 +103,18 @@ a {
 }
 
 .formulaire{
-
+    
     margin-top: 20px;
     margin-left: 40px;
-    margin-right: 20px;
-    padding-bottom: 30px;
+    height: 700px;
+    width: 900px;
     background-color: white;
     border-radius: 15px;
     box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.10);
+   
+    
+    
 }
-    
-    
-
 .titre-formulaires{
     margin-top: 30px;
     margin-left: 30px;
@@ -261,24 +267,6 @@ footer {
 @media (max-width: 700px) {
     #footer-container {
         text-align: center;
-    }
-}
-@media (max-width: 800px) {
-    #contenair {
-        grid-template-columns: 1fr;
-    }
-
-    .formulaire {
-        margin-left: 20px;
-        margin-right: 20px;
-    }
-
-    .titre-formulaires {
-        grid-template-columns: 1fr;
-    }
-
-    #button button {
-        width: 50%;
     }
 }
 

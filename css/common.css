@@ -12,6 +12,12 @@ body {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+    color: #333333;
+    font-size: 1.1rem;
+}
+
+h2, h3 {
+    color: #12350F;
 }
 
 /*  =========================
@@ -41,7 +47,13 @@ header ul {
     padding: 0;
 }
 
-
+#contact {
+    border: 2px solid black;
+    padding: 7px 10px 7px 10px;
+    border-radius: 20px;
+    background-color: #12350F;
+    color: #FFFFFF;
+}
 
 a {
     text-decoration: none;
@@ -120,8 +132,8 @@ footer {
     ========================= */
 
 @media (min-width: 1000px) {
-    #hero-container {
-        font-size: 1.8rem;
+    body {
+        font-size: 1.4rem;
     }
 }
 
