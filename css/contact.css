@@ -78,11 +78,8 @@ a {
 }
 
 #contact {
-    border: 2px solid black;
-    padding: 7px 10px 7px 10px;
-    border-radius: 20px;
-    background-color: #12350F;
-    color: #FFFFFF;
+    
+   border-bottom: 2px solid #A84E32;
 }
 
 #contenair{
