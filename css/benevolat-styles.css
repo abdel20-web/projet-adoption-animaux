@@ -268,10 +268,6 @@
         font-size: 1rem;
     }
     .faq-hamburger {
-        flex-wrap: wrap;
-    }
-
-/*    .faq-hamburger {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
     }
@@ -280,5 +276,5 @@
     }
     .faq-burger {
         justify-self: right;
-    }*/
+    }
 }
