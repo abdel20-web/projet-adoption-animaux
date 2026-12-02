@@ -186,9 +186,9 @@
     justify-content: space-between;
     align-items: center;
     padding: 20px 15px;
-    gap: 15px;
     cursor: pointer;
     box-sizing: border-box;
+    gap: 12px;
 }
 
 .faq-paragraph {
@@ -266,11 +266,8 @@
         grid-template-columns: minmax(0, 1fr);
         gap: 20px;
     }
-    .nav-faq {
-        font-size: 0.9rem;
-    }
-    .faq-burger {
-        width: 15px;
-        height: 15px;
+    .faq-hamburger h3 {
+        font-size: 1rem;
+        line-height: 1.3;
     }
 }
