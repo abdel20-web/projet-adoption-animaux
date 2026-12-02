@@ -264,17 +264,7 @@
         grid-template-columns: minmax(0, 1fr);
         gap: 20px;
     }
-    #faq {
-        font-size: 1rem;
-    }
-    .faq-hamburger {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-    }
-    .faq-hamburger h3 {
-        justify-self: left;
-    }
-    .faq-burger {
-        justify-self: right;
+    .nav-faq {
+        font-size: 0.9rem;
     }
 }
