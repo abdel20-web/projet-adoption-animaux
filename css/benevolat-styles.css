@@ -269,4 +269,8 @@
     .nav-faq {
         font-size: 0.9rem;
     }
+    .faq-burger {
+        width: 15px;
+        height: 15px;
+    }
 }
