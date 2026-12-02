@@ -199,7 +199,6 @@
     background: transparent;
     width: 25px;
     height: 25px;
-    overflow: hidden;
 }
 
 .cross {
@@ -267,5 +266,9 @@
     }
     #faq {
         font-size: 1rem;
+    }
+    #faq-hamburger {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
     }
 }
