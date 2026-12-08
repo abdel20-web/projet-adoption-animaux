@@ -231,6 +231,10 @@ h1{
 }
 
 .contenair-coordonées h2 {
+    border-bottom: none;
+}
+
+.contenair-coordonées h2 {
     color: #A84E32;
     margin-bottom: 8px;
 }
