@@ -213,7 +213,7 @@ h1{
 }
 .coordonnees {
     color: #A84E32;
-    margin-top: 20px;
+    margin-top: 50px;
     margin-left: 30px;
     text-align: center;
 }
@@ -225,6 +225,8 @@ h1{
 }
 
 .contenair-coordonées {
+    
+  
     display: flex;
     flex-direction: column;
     gap: 25px;
@@ -240,6 +242,7 @@ h1{
 }
 
 .contenair-coordonées p {
+    margin-top : 25px;
     color: black;
 }
 
