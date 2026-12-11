@@ -277,6 +277,9 @@ label.btn-card {
    ===================== */
 
 @media (max-width: 700px) {
+    #adoption {
+        border-bottom: none;
+    }
     a {
         text-decoration: none;
         color: black;

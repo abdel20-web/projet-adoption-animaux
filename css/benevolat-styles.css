@@ -6,6 +6,11 @@
     border-bottom: 2px solid #A84E32;
 }
 
+h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
 /*  =========================
     02. BENTO GRID
     ========================= */
@@ -162,7 +167,6 @@
     flex-direction: column;
     gap: 20px;
     border-radius: 15px;
-    padding: 15px;
     box-sizing: border-box;
 }
 
@@ -239,6 +243,10 @@
     ========================= */
 
 @media (min-width: 1000px) {
+    #cards {
+        width: 70%;
+        margin-inline: auto;
+    }
     .competences .card-content-container {
         font-size: 1.6rem;
         text-align: center;
@@ -250,14 +258,16 @@
 }
 
 @media (max-width: 700px) {
+    #benevolat {
+        border-bottom: none;
+    }
     #cards{
-        grid-template-columns: minmax(0, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         grid-template-areas: 
-            "promenade"
-            "refuge"
-            "famille"
-            "dons"
-            "competences";
+            "promenade promenade"
+            "refuge famille"
+            "dons dons"
+            "competences competences";
     }
     .competences .card-content-container {
         padding: 15px;

@@ -1,12 +1,15 @@
+/*  =========================
+    01. GLOBAL STYLES
+    ========================= */
 
 * {
     margin: 0;
     padding: 0;
 }
 
-
-
-/* HEADER */
+/*  =========================
+    02. HEADER & NAVIGATION
+    ========================= */
 
 header {
     display: flex;
@@ -21,8 +24,6 @@ header {
     height: auto;
     margin-left: -25px;
 }
-
-
 
 header ul {
     list-style: none;
@@ -39,7 +40,9 @@ a {
     cursor: pointer;
 }
 
-
+/*  =========================
+    03. HERO
+    ========================= */
 
 #hero {
     background-image: linear-gradient(
@@ -69,97 +72,79 @@ a {
     gap: 20px;
 }
 
-@media (min-width: 1000px) {
-    #hero-container {
-        font-size: 1.8rem;
-    }
-}
+/*  =========================
+    05. CONTACT LAYOUT
+    ========================= */
 
-#contact {
-   border-bottom: 2px solid #A84E32;
-}
-
-#contenair{
+#container{
     display: grid;
     grid-template-columns: 1fr 2fr;
     gap: 20px;
-    width: 90%;
-    margin: 0 auto;
+    margin: 30px auto;
+    padding-right: 20px;
+    justify-items: center;
 }
 
+/*  =========================
+    06. CONTACT FORM
+    ========================= */
 
-#contenair>h1{
-    margin-left: 30px;
-   
-    
-}
-.formulaire h1{
-    font-style: italic;
-    margin-top: 5px;
-}
-
-.formulaire{
-
-    margin-top: 20px;
-    margin-left: 20px;
+#formulaire{
     width: 100%;
-    max-width: 900px;
     box-sizing: border-box;
     background-color: white;
     border-radius: 15px;
     box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.10);
-    padding: 30px; 
+    padding: 20px; 
 }
-.titre-formulaires{
+
+#formulaire h1{
+    font-style: italic;
+    margin-top: 5px;
+}
+
+#titres-formulaire{
     margin-top: 30px;
     display:grid;
     grid-template-columns: 1fr 1fr;
     gap: 20px;
    
 }
-label[for="nom"],label[for="Prénom"],label[for="email"],label[for="sujet"],label[for="message"]{
+
+label[for="nom"],label[for="prenom"],label[for="email"],label[for="sujet"],label[for="message"]{
     font-size: 1.2rem;
-    
     color:#A84E32;
 }
 
-
-
-
-#nom,#Prénom {
-    
+#nom, #prenom {
     padding: 5px;  
     margin-top: 10px;
     width: 100%;
     box-sizing: border-box;
     font-size: 12px;
-
-   
 }
 
-
-
-.email{
+#email{
     grid-column:1/-1;
 }
-#email{
+
+#email-input {
     padding: 5px;  
     margin-top: 10px;
     width: 100%;
     box-sizing: border-box;
-    font-size: 12px;
-   
+    font-size: 12px;  
 }
+
 h1{
     text-align: center;
+}
 
-}
-.sujet {
-    grid-column: 1 / -1;
-    
-}
 #sujet {
+    grid-column: 1 / -1;
+}
 
+#sujet-select {
     background-color: white;
     width: 100%;
     padding: 10px;
@@ -167,13 +152,13 @@ h1{
     box-sizing: border-box;
     font-size: 16px;
     border:1px solid #ccc;
-
 }
-.message{
+
+#message{
     grid-column: 1 / -1;
 }
-#message {
 
+#message-text-area {
     width: 100%;
     height: 200px;
     box-sizing: border-box;
@@ -182,23 +167,18 @@ h1{
     background-color: white;
     padding: 10px;
     margin-top: 10px;
-    box-sizing: border-box;
-
-    
 }
+
 #button{
     display: flex;
     justify-content: flex-end;
     width:100%;
     box-sizing: border-box; 
     margin-top: 40px;
-    
-    
 }
-#button button{
+
+button{
     width: 30%;
-    justify-self:bottom;
-    align-self:bottom;
     padding: 10px;
     background-color: #A84E32;
     border: none;
@@ -206,45 +186,47 @@ h1{
     color: white;
     margin-right: 0;
 }
-#button button:hover{
-    background-color: #A84E32;
+
+button:hover{
     opacity: 0.8;
     cursor:pointer;
 }
-.coordonnees {
+/*  =========================
+    07. CONTACT DETAILS
+    ========================= */
+
+#container-contact {
     color: #A84E32;
-    margin-top: 50px;
-    margin-left: 30px;
+    margin-top: 25px;
     text-align: center;
 }
 
-.coordonnees h1 {
+#container-contact h1 {
     color: black;
     font-style: italic;
     margin-bottom: 30px;
 }
 
-.contenair-coordonées {
-    
-  
+#contact-details {
     display: flex;
     flex-direction: column;
     gap: 25px;
 }
 
-.contenair-coordonées h2 {
+#contact-details h2 {
     border-bottom: none;
-}
-
-.contenair-coordonées h2 {
     color: #A84E32;
     margin-bottom: 8px;
 }
 
-.contenair-coordonées p {
+#contact-details p {
     margin-top : 25px;
     color: black;
 }
+
+/*  =========================
+    08. FOOTER
+    ========================= */
 
 footer {
     background-color: #12350F;
@@ -265,25 +247,31 @@ footer {
     margin-top: 5px;
 }
 
-@media (max-width: 700px) {
-    #footer-container {
-        text-align: center;
-    }
+/*  =========================
+    09. RESPONSIVE DESIGN
+    ========================= */
 
+@media (min-width: 1000px) {
+    #hero-container {
+        font-size: 1.8rem;
+    }
 }
-@media (max-width: 1000px) {
-    #contenair {
+
+@media (max-width: 800px) {
+    #container {
         grid-template-columns: 1fr;
     }
-
-    .formulaire {
+    #formulaire {
         margin: 20px auto;
         width: 95%;
     }
-
-    .coordonnees {
+    #container-contact {
         margin-left: 10px;
     }
 }
 
-
+@media (max-width: 700px) {
+    #footer-container {
+        text-align: center;
+    }
+}
