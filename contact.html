@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 <html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact - Adopte un Compagnon</title>
-    <link rel="stylesheet" href="css/common.css">
-    <link rel="stylesheet" href="css/contact.css">
-    
-</head>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contact</title>
+        <link rel="stylesheet" href="css/common.css">
+        <link rel="stylesheet" href="css/contact.css">
+    </head>
+
 <body>
      <header>
         <a href="index.html"><img src="img/logo.png" alt="Adopte un Compagnon" id="dog-logo"></a>
@@ -17,7 +17,7 @@
                 <li><a href="adoption.html" id="adoption">Adoption</a></li>
                 <li><a href="stories.html" id="stories">Success stories</a></li>
                 <li><a href="associations.html" id="associations">Associations</a></li>
-                <li><a href="benevolat.html" id="benevolat">Bénévolats</a></li>  
+                <li><a href="benevolat.html" id="benevolat">Bénévolat</a></li>  
                 <li><a href="contact.html" id="contact">Contact</a></li>
             </ul>
         </nav>
@@ -28,104 +28,85 @@
                 <span class="line"></span>
                 <span class="line"></span>
             </label>
-            <ul class="menu">
-                <li><a href="index.html">Accueil</a></li>
-                <li><a href="adoption.html">Adoption</a></li>
-                <li><a href="stories.html">Success stories</a></li>
-                <li><a href="associations.html">Associations</a></li>
-                <li><a href="benevolat.html" id="benevolat">Bénévolats</a></li>  
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
         </nav>
     </header>
-
         
     <main>
         <section id="hero">
             <div id="hero-container">
                 <h1>Contactez-nous</h1>
-                <p>Une question sur un chien, une adopotion ou une association ? Nous sommes à votre écoute.</p>
+                <p>Une question sur un animal, une adoption ou une association ? Nous sommes à votre écoute.</p>
             </div>
         </section>
     
-         <div id="contenair" >
-            <div class="coordonnees">
+         <section id="container" >
+
+            <div id="container-contact">
                 <h1>Nos coordonnées 🐾 </h1>
-                <div class ="contenair-coordonées">
-                    <div class="Email">
+                <div id="contact-details">
+                    <div>
                         <h2>Email</h2>
                         <p>contact@adopteuncompagnon.be</p>
                     </div>
 
-                    <div class="telephone">
+                    <div>
                         <h2>Téléphone</h2>
                         <p>+32 2 123 45 67</p>
                     </div>
 
-                    <div class="Adresse">
+                    <div>
                         <h2>Adresse</h2>
                         <p>Rue des refuges 12 <br> 1180 Uccle (Bruxelles)</p>
                     </div>
-                    <div class ="horaire">
+                    <div>
                         <h2>Horaires</h2>
                         <p>Lundi - Vendredi : 9h - 18h <br> Samedi : 10h - 16h <br> Dimanche : Fermé</p>
-                    </div>
-                    
+                    </div>        
                 </div>
             </div>
-            <div class="formulaire">
+            <div id="formulaire">
                 <form>
                     <h1>Formulaire de contact 🐶</h1>
-                    <div class="titre-formulaires">
+                    <div id="titres-formulaire">
                         <div>
                             <label for="nom">Nom :</label>  
                             <input type="text" id="nom" name="nom" required>
                         </div>
                     
                         <div>
-                            <label for ="Prénom">Prénom :</label>
-                            <input type="text" id="Prénom" name="Prénom" required>
+                            <label for ="prenom">Prénom :</label>
+                            <input type="text" id="prenom" name="prenom" required>
                         </div>
 
-                        <div class="email">
-                            <label for="email">Email :</label>
-                            
-                            <input type="email" id="email" name="email" required>
+                        <div id="email">
+                            <label for="email-input">Email :</label>
+                            <input type="email" id="email-input" name="email" required>
                         </div>
-
                         
-                        <div class="sujet">
-                            <label for="sujet">Sujet :</label>
-                               
-                            <select id="sujet" name="sujet" required>
+                        <div id="sujet">
+                            <label for="sujet-select">Sujet :</label>
+                            <select id="sujet-select" name="sujet" required>
                                 <option value="adoption">Adoption</option>
                                 <option value="succes-stories">Success Stories</option>
-                                <option value="Volontariat">Volontariat</option>
                                 <option value="Associations">Associations</option>
-                                <option value="Bénévolats">Bénévolats</option>
+                                <option value="Bénévolat">Bénévolats</option>
                                 <option value="Autres">Autres</option>
                             </select>
-                        
                         </div>
 
-                        <div class="message">
-                            <label for="message">Message :</label>
-                            
-                            <textarea id="message" name="message" rows="9" maxlength="200" placeholder="Ecris ton message..." required></textarea>
+                        <div id="message">
+                            <label for="message-text-area">Message :</label>
+                            <textarea id="message-text-area" name="message" rows="9" maxlength="200" placeholder="Ecrivez votre message..." required></textarea>
                         </div>
                     </div>
 
                     <div id="button">
-                        <button type="submit">Envoyer le message</button>
+                        <button type="reset">Envoyer le message</button>
                     </div>
-                        
-                </form>
-
                 
+                </form>
             </div>
-
-         </div>
-
+        </section>
     </main>
     
     <footer>
