@@ -142,13 +142,6 @@ footer {
 }
 
 @media (max-width: 700px) {
-    #contact {
-        border: none;
-        padding: 0;
-        border-radius: 0;
-        background-color: transparent;
-        color: #FFFFFF;
-    }
     #nav-largeScreen,
     #menu-toggle
     {
