@@ -10,6 +10,9 @@
 /*  =========================
     02. HEADER & NAVIGATION
     ========================= */
+#contact {
+   border-bottom: 2px solid #A84E32;
+}
 
 header {
     display: flex;
